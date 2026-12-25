@@ -1,0 +1,5 @@
+decisions 250  outcome changes 0  error mismatches 0  token-count mismatches 0
+max |dp| 1.04e-05  median 4.77e-07  p99 3.58e-06  max |d action| 0.00e+00  max |d confidence| 5.20e-06  max |d score| 6.79e-06
+{"open_ms":558.2,"first_ms":6427,"median_ms":4509.9,"wasm_memory_mb":73.75,"rss_mb":906}
+{"open_ms":558.9,"first_ms":4757.2,"median_ms":5054.9,"wasm_memory_mb":73.75,"rss_mb":904}
+{"open_ms":558.8,"first_ms":5879.1,"median_ms":5165.4,"wasm_memory_mb":73.75,"rss_mb":904}

@@ -1,0 +1,4 @@
+RENDER IDENTICAL 299995
+TOKENS IDENTICAL 59558
+decisions 250  outcome changes 0  error mismatches 0  token-count mismatches 0
+max |dp| 7.90e-06  median 3.80e-07  p99 3.64e-06  max |d action| 0.00e+00  max |d confidence| 4.94e-06  max |d score| 6.02e-06

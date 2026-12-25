@@ -1,0 +1,118 @@
+[
+ {
+  "variant": "current",
+  "cold_disk_ms": 5412,
+  "cold_cached_ms": 4585,
+  "short_ms": 168.8,
+  "peak_rss_mb": 1694,
+  "peak_anon_mb": 1669,
+  "three_ms": 593.6,
+  "long_ms": 2192.5
+ },
+ {
+  "variant": "min",
+  "cold_disk_ms": 4367,
+  "cold_cached_ms": 2728,
+  "short_ms": 143.9,
+  "three_ms": 428.7,
+  "long_ms": 2200.6,
+  "peak_rss_mb": 1631,
+  "peak_anon_mb": 1605,
+  "steady_anon_mb": 1605
+ },
+ {
+  "variant": "f16",
+  "cold_disk_ms": 670,
+  "cold_cached_ms": 202,
+  "short_ms": 162.8,
+  "three_ms": 558.2,
+  "long_ms": 1539.0,
+  "peak_rss_mb": 737,
+  "peak_anon_mb": 25,
+  "steady_anon_mb": 25
+ },
+ {
+  "variant": "q8",
+  "cold_disk_ms": 434,
+  "cold_cached_ms": 161,
+  "short_ms": 141.6,
+  "three_ms": 454.0,
+  "long_ms": 1472.5,
+  "peak_rss_mb": 410,
+  "peak_anon_mb": 28,
+  "steady_anon_mb": 28
+ },
+ {
+  "variant": "musl",
+  "cold_disk_ms": 764,
+  "cold_cached_ms": 208,
+  "short_ms": 187.2,
+  "three_ms": 662.5,
+  "long_ms": 1796.3,
+  "peak_rss_mb": 733,
+  "peak_anon_mb": 23,
+  "steady_anon_mb": 1
+ },
+ {
+  "variant": "f16-1t",
+  "cold_disk_ms": 738,
+  "cold_cached_ms": 503,
+  "short_ms": 472.7,
+  "three_ms": 1531.0,
+  "long_ms": 5388.6,
+  "peak_rss_mb": 731,
+  "peak_anon_mb": 19,
+  "steady_anon_mb": 19
+ },
+ {
+  "variant": "wasm-ram",
+  "cold_disk_ms": 2163,
+  "cold_cached_ms": 1801,
+  "short_ms": 1533.9,
+  "wasm_memory_mb": 89.75,
+  "peak_rss_mb": 916,
+  "three_ms": 7799.6,
+  "long_ms": 20137.4
+ },
+ {
+  "variant": "wasm-stream",
+  "cold_disk_ms": 2149,
+  "cold_cached_ms": 1806,
+  "short_ms": 1481.7,
+  "wasm_memory_mb": 89.75,
+  "peak_rss_mb": 136,
+  "three_ms": 6781.8,
+  "long_ms": 19258.9
+ },
+ {
+  "variant": "wasm-relaxed",
+  "cold_disk_ms": 1866,
+  "cold_cached_ms": 1624,
+  "short_ms": 1235,
+  "wasm_memory_mb": 89.75,
+  "peak_rss_mb": 916,
+  "three_ms": 5491.3,
+  "long_ms": 17443
+ },
+ {
+  "variant": "f16",
+  "cold_disk_ms": 891,
+  "cold_cached_ms": 225,
+  "short_ms": 170.6,
+  "three_ms": 562.4,
+  "long_ms": 1719.6,
+  "peak_rss_mb": 739,
+  "peak_anon_mb": 26,
+  "steady_anon_mb": 26
+ },
+ {
+  "variant": "current",
+  "cold_disk_ms": 5244,
+  "cold_cached_ms": 4497,
+  "short_ms": 159.4,
+  "peak_rss_mb": 1694,
+  "peak_anon_mb": 1669,
+  "three_ms": 480.1,
+  "long_ms": 1922.1
+ }
+]

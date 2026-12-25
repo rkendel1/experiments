@@ -1,0 +1,19 @@
+# Production's own laya.rs, unchanged apart from imports, over ONNX Runtime, without the surrounding framework.
+[package]
+name = "laya-minimized"
+version = "0.1.0"
+edition = "2021"
+publish = false
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+sha2 = "0.10"
+tokenizers = { version = "0.22", default-features = false, features = ["onig"] }
+ort = "=2.0.0-rc.10"
+[profile.release]
+opt-level = "z"
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true
+[workspace]

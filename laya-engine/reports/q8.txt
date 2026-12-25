@@ -1,0 +1,6 @@
+decisions 250  outcome changes 4  error mismatches 0  token-count mismatches 0
+max |dp| 5.21e-02  median 3.94e-03  p99 4.22e-02  max |d action| 0.00e+00  max |d confidence| 5.21e-02  max |d score| 1.06e-01
+  FLIP (id, question, oracle, candidate, oracle margin) support-0000 urgency 1.0364688988775015 1.0545066017657518 0.0023
+  FLIP (id, question, oracle, candidate, oracle margin) support-0013 urgency 1.179482634179294 1.1759782144799829 0.0034
+  FLIP (id, question, oracle, candidate, oracle margin) support-0017 urgency 1.079245362430811 1.1168021261692047 0.0013
+  FLIP (id, question, oracle, candidate, oracle margin) structured-0061 risk 1.025827705860138 1.0192004442214966 0.013

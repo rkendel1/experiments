@@ -1,0 +1,31 @@
+decisions 250  outcome changes 29  error mismatches 0  token-count mismatches 0
+max |dp| 3.60e-01  median 3.71e-02  p99 2.92e-01  max |d action| 0.00e+00  max |d confidence| 3.19e-01  max |d score| 8.60e-01
+  FLIP (id, question, oracle, candidate, oracle margin) support-0000 urgency 1.0364688988775015 1.0684247175231576 0.0023
+  FLIP (id, question, oracle, candidate, oracle margin) support-0007 urgency 2.3218274861574173 2.554195925593376 0.1535
+  FLIP (id, question, oracle, candidate, oracle margin) support-0008 department technical billing 0.1333
+  FLIP (id, question, oracle, candidate, oracle margin) support-0009 urgency 1.0228887181729078 1.2091158227995038 0.0032
+  FLIP (id, question, oracle, candidate, oracle margin) support-0012 urgency 1.3134781457483768 1.2369529735296965 0.0014
+  FLIP (id, question, oracle, candidate, oracle margin) support-0016 department sales legal 0.065
+  FLIP (id, question, oracle, candidate, oracle margin) support-0018 urgency 1.2565026730298996 1.3424153923988342 0.0445
+  FLIP (id, question, oracle, candidate, oracle margin) chip-0038 verdict CONTINUE ESCALATE 0.1606
+  FLIP (id, question, oracle, candidate, oracle margin) structured-0050 action alert log 0.1443
+  FLIP (id, question, oracle, candidate, oracle margin) structured-0050 risk 1.500614196062088 1.1858922392129898 0.0084
+  FLIP (id, question, oracle, candidate, oracle margin) structured-0051 action alert log 0.0304
+  FLIP (id, question, oracle, candidate, oracle margin) structured-0051 risk 0.9548549521714449 0.8131623491644859 0.2567
+  FLIP (id, question, oracle, candidate, oracle margin) structured-0056 risk 2.1260367333889008 1.2664047628641129 0.3635
+  FLIP (id, question, oracle, candidate, oracle margin) structured-0057 risk 0.7621014146134257 0.6150815826840699 0.1562
+  FLIP (id, question, oracle, candidate, oracle margin) structured-0061 critical True False 0.5546
+  FLIP (id, question, oracle, candidate, oracle margin) structured-0063 risk 0.8143749628216028 0.7710677990689874 0.0654
+  FLIP (id, question, oracle, candidate, oracle margin) structured-0065 action ignore log 0.1365
+  FLIP (id, question, oracle, candidate, oracle margin) boundary-options-0068 pick option 1 option 0 0.0195
+  FLIP (id, question, oracle, candidate, oracle margin) boundary-options-0069 pick option 2 option 0 0.0483
+  FLIP (id, question, oracle, candidate, oracle margin) boundary-options-0070 pick option 2 option 0 0.048
+  FLIP (id, question, oracle, candidate, oracle margin) boundary-options-0071 pick option 2 option 0 0.0623
+  FLIP (id, question, oracle, candidate, oracle margin) boundary-options-0078 pick o100 o19 0.092
+  FLIP (id, question, oracle, candidate, oracle margin) boundary-options-0079 pick o0 o11 0.0604
+  FLIP (id, question, oracle, candidate, oracle margin) boundary-options-0080 lv 3.565343976020813 3.3449021838605404 0.0381
+  FLIP (id, question, oracle, candidate, oracle margin) boundary-state-0098 c yes no 0.1982
+  FLIP (id, question, oracle, candidate, oracle margin) boundary-state-0100 c yes no 0.1999
+  FLIP (id, question, oracle, candidate, oracle margin) boundary-state-0105 c yes no 0.0299
+  FLIP (id, question, oracle, candidate, oracle margin) boundary-state-0109 c no yes 0.0448
+  FLIP (id, question, oracle, candidate, oracle margin) boundary-desc-0116 c  a A 0.0235

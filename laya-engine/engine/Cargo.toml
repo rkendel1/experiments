@@ -1,0 +1,22 @@
+# The Laya decision engine: no dependencies, one source for native and wasm32-unknown-unknown.
+[package]
+name = "laya-engine"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+crate-type = ["rlib", "cdylib", "staticlib"]
+
+[[bin]]
+name = "laya"
+path = "src/bin/laya.rs"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true
+
+[workspace]
